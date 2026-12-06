@@ -13,8 +13,8 @@
     "lint:fix": "oxlint --fix --fix-suggestions"
   },
   "devDependencies": {
-    "@commitlint/cli": "=21.2.4",
-    "@commitlint/config-conventional": "=21.2.4",
+    "@commitlint/cli": "=21.3.0",
+    "@commitlint/config-conventional": "=21.3.0",
     "oxfmt": "=0.80.0",
     "oxlint": "=1.95.0",
     "oxlint-tsgolint": "=7.0.2009"
